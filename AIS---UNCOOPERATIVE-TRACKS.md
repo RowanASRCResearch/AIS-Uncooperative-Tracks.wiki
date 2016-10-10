@@ -28,10 +28,6 @@ Command Format:          **[MMSI #][time][1 or 0][file path]**
 Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 
-#Visual Output#
-
-![](https://drive.google.com/file/d/0B_CNWuNcpcEHSWNmWTVveUNiUWM)
-
 
 #Documentation#
 **Fasade Package**
