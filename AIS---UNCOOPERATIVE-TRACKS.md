@@ -21,9 +21,9 @@ Using this program is as easy as running it on the command line. It requires the
 
 4. file path containing weather vector information for the area where the algorithm will be run **[optional]**
 
-Command Format ->    [MMSI #][time][1 or 0][file path]
+Command Format ->    **[MMSI #][time][1 or 0][file path]**
 
-Command Example ->   244790009 13 0 '/stuff/buoys.txt'
+Command Example ->   **244790009 13 0 '/stuff/buoys.txt'**
 
 
 
