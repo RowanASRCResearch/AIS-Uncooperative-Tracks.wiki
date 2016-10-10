@@ -7,6 +7,7 @@ This software uses an algorithm which determines the approximate location of a v
 This implementation also uses weather data in order to make the Area of Prediction more accurate. 
 
 #The Use of Weather Data 
+For calculating the weather data, we treated 
 
 #Set Up
 * View the Read me by clicking [HERE](https://github.com/RowanASRCResearch/AIS-Uncooperative-Tracks/blob/dev/README.md)
