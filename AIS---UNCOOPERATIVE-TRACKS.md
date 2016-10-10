@@ -11,11 +11,15 @@ This implementation also uses weather data in order to make the Area of Predicti
 
 
 #How-to#
-Using this program is as easy as running it on the command line. It requires the four(4) following arguments: 
+Using this program is as easy as running it on the command line. It requires the four(4) following arguments:
+ 
 1. The MMSI Number 
+
 2. The amount of time after LOW in minutes
-3. either a 0 (for polygon) or 1 (for collection of paths)
-4. file path containing weather vector information for the area where the algorithm will be run 
+
+3. either a 0 (for polygon) or 1 (for collection of paths) **[optional]**
+
+4. file path containing weather vector information for the area where the algorithm will be run **[optional]**
 
 Command Format ->    [MMSI #][time][1 or 0][file path]
 
