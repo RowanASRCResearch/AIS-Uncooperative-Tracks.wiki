@@ -28,10 +28,10 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 
 #Documentation#
-*** Fasade Package **
+** Fasade Package **
 
-*** Gathering.Wind Package**
+** Gathering.Wind Package**
 
-*** Prediction Package**
+** Prediction Package**
 
-*** IO Package**
+** IO Package**
