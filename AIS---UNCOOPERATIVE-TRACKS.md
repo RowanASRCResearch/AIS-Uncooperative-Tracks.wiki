@@ -7,7 +7,7 @@ This software uses an algorithm which determines the approximate location of a v
 This implementation also uses weather data in order to make the Area of Prediction more accurate. 
 
 #The Use of Weather Data 
-For calculating the weather data, we treated 
+For calculating the weather data, we treated the wind and current effects as vectors that would effect the vessel's speed and direction.  Using vector addition, we added our randomly generated wind and current vectors together to get one vector that would be interacting with the vessel vector.  We then added that vector to the vessel vector itself to change the path of the vessel vector to one that would be reflected on the wind and current forces.  If wind and current vectors could be accurately measured, then accuracy would be greatly increased for the algorithm.
 
 #Set Up
 * View the Read me by clicking [HERE](https://github.com/RowanASRCResearch/AIS-Uncooperative-Tracks/blob/dev/README.md)
@@ -58,6 +58,7 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 1. GeoVector
 
+* This class defines what a vector is, either based upon speed and angle, or x-coordinate and y-coordinates. This class also handles the vector addition to create a new GeoVector upon completion.
 
 2. Main
 
