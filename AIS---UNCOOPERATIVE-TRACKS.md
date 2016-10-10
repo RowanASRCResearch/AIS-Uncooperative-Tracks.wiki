@@ -6,7 +6,7 @@ This software uses an algorithm which determines the approximate location of a v
 
 This implementation also uses weather data in order to make the Area of Prediction more accurate. 
 
-#The Use of Weather Data# 
+#The Use of Weather Data 
 
 
 
