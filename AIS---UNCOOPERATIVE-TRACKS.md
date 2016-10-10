@@ -39,14 +39,15 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 **Gathering.Wind Package**
 
-**1. ApiFascade **
+1. ApiFascade 
 
      * This Class is a facade that allows user to get the result from an NOA API call by specifying the Station ID number and the to & from date it returns a station object containing the 's' and 'd' values form the specified station for the specified date
 
-**2. RadiusGenerator **
+2. RadiusGenerator 
+
      *This class takes coordinates and a distance as input and returns a list of points making up a circle of the specified radius
 
-**3. Station**
+3. Station
 
      * station objects used to hold station information
 
@@ -62,7 +63,7 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 4. Point 
 
-5. Port **
+5. Port 
 
 **IO Package**
 
