@@ -4,7 +4,22 @@ A big problem in the maritime domain awareness community is the location of ship
 #About#
 This software uses an algorithm which determines the approximate location of a vessel that has experienced loss of signal (LOS). The algorithm developed is based on historical AIS data, accessed via the MMSI number of the ship. This java implementation produces a KML output containing elements, making up an area of prediction.  With the KML output file, the user can view the predicted area of missing vessels on either Google Earth or Google Maps.  This provides a simple way to view the output of the algorithm.
 
+This implementation also uses weather data in order to make the Area of Prediction more accurate. 
+
+#The Use of Weather Data# 
+
+
+
 #How-to#
-This 
+Using this program is as easy as running it on the command line. It requires the four(4) following arguments: 
+1. The MMSI Number 
+2. The amount of time after LOW in minutes
+3. either a 0 (for polygon) or 1 (for collection of paths)
+4. file path containing weather vector information for the area where the algorithm will be run 
+
+Command Format ->    [MMSI #][time][1 or 0][file path]
+Command Example ->   244790009 13 0 '/stuff/buoys.txt'
+
+
 
 #Documentation#
