@@ -45,7 +45,7 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 2. RadiusGenerator 
 
-     *This class takes coordinates and a distance as input and returns a list of points making up a circle of the specified radius
+     * This class takes coordinates and a distance as input and returns a list of points making up a circle of the specified radius
 
 3. Station
 
