@@ -30,7 +30,7 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 #Visual Output#
 
-![](https://drive.google.com/file/d/0B_CNWuNcpcEHSWNmWTVveUNiUWM/view?usp=sharing)
+![](https://drive.google.com/file/d/0B_CNWuNcpcEHSWNmWTVveUNiUWM)
 
 
 #Documentation#
