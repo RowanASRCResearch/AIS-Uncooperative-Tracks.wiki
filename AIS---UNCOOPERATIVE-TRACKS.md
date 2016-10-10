@@ -68,8 +68,11 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 4. Point 
 
+* A lat-long object. 
+
 5. Port 
 
+* A port object holding information about a specific port 
 **IO Package**
 
 1. KMLBuilder
