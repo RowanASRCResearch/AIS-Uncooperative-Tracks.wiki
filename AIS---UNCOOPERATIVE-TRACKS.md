@@ -56,7 +56,7 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 **Prediction Package**
 
 1. GeoVector
-*  
+
 
 2. Main
 
