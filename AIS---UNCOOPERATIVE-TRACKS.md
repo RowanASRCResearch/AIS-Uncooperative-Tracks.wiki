@@ -52,16 +52,16 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 
 **Prediction Package**
 
-**1. GeoVector**
+1. GeoVector
 
-**2. Main**
+2. Main
 
-**3. PathPredictor **
+3. PathPredictor 
 
-**4. Point **
+4. Point 
 
-**5. Port **
+5. Port **
 
 **IO Package**
 
-**1. KMLBuilder**
+1. KMLBuilder
