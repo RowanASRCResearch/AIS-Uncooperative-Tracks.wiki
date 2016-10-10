@@ -9,7 +9,7 @@ This implementation also uses weather data in order to make the Area of Predicti
 #The Use of Weather Data 
 
 #Set Up
-
+* View the Read me by clicking [HERE](https://github.com/RowanASRCResearch/AIS-Uncooperative-Tracks/blob/dev/README.md)
 #How-to#
 Using this program is as easy as running it on the command line. It requires the four(4) following arguments:
  
