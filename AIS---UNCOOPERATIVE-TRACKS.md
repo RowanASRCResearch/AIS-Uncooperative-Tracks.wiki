@@ -1,3 +1,0 @@
-# About#
-#How-to#
-#Documentation#
