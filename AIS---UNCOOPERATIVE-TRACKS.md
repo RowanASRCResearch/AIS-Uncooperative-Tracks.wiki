@@ -56,10 +56,15 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 **Prediction Package**
 
 1. GeoVector
+*  
 
 2. Main
 
+* This method runs all of the other classes method in the appropriate order given the arguments inputted. 
+
 3. PathPredictor 
+
+* This class is responsible for calculating the trajectory of a vessel going at a certain speed on the ocean and show how said trajectory is affected by currents and winds using data pulled from buoy stations
 
 4. Point 
 
@@ -68,3 +73,5 @@ Command Example:         **244790009 13 0 '/stuff/buoys.txt'**
 **IO Package**
 
 1. KMLBuilder
+
+* This class is a generates a kml file using a string as an input.
